@@ -1,0 +1,52 @@
+{
+  "final_model": "Voting ensemble",
+  "target": "SET (dB)",
+  "categorical_features": [
+    "MXene type",
+    "Matrix",
+    "Second filler"
+  ],
+  "numeric_features": [
+    "MXene content (wt%)",
+    "Second filler (wt%)",
+    "log10_thickness",
+    "log10_conductivity",
+    "SE_physics_dB"
+  ],
+  "test_metrics": {
+    "R2": 0.8706812270365787,
+    "MAE_dB": 4.762700854297448,
+    "RMSE_dB": 6.421536901996607
+  },
+  "cv_R2_train": 0.8459370689489122,
+  "repeated_cv_R2_mean_std": [
+    0.8525248972462971,
+    0.04131280098000343
+  ],
+  "unseen_papers_R2_mean_std": [
+    0.6750772294361344,
+    0.02970685865606691
+  ],
+  "unseen_papers_MAE_dB": 8.263665907293898,
+  "PI90_halfwidth_dB": 13.099442429131713,
+  "PI90_coverage_unseen_papers": 0.7921409214092141,
+  "valid_band": "X-band (8.2-12.4 GHz)",
+  "required_inputs": [
+    "Conductivity (S/m)"
+  ],
+  "environment": {
+    "Python": "3.13.18",
+    "Operating system": "Linux-6.18.44-fc-v4990-x86_64-with-glibc2.39",
+    "Processor": "x86_64",
+    "CPU cores": "4",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "xgboost": "3.5.0",
+    "lightgbm": "4.7.0",
+    "shap": "0.54.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "Random seed": "42"
+  }
+}

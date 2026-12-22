@@ -1,0 +1,54 @@
+﻿DOI,Year,Films,MXene type(s),Matrix(es),Second filler(s),MXene content (wt%),Thickness (um),Conductivity (S/m),SET (dB)
+10.1126/science.aag2421,2016,14,"Mo2Ti2C3Tx, Mo2TiC2Tx, Ti3C2Tx","No matrix, SA",No second filler,10–100,1.5–45,50–466510,15.5–89
+10.1002/adfm.201801972,2018,1,Ti3C2Tx,Protein (SRT),No second filler,-,1.35,75000,50
+10.1021/acsami.8b18347,2018,5,Ti3C2Tx,PEDOT:PSS,No second filler,75–100,7.2–15.5,2040–100000,8.99–42.48
+10.1021/acsnano.8b00997,2018,2,Ti3C2Tx,CNF,No second filler,80–90,47–74,115.5–739.4,21.8–23.3
+10.1002/adfm.201907451,2019,1,Ti3C2Tx,No matrix,SWCNT,60,1,290000,31
+10.1002/admi.201802040,2019,14,Ti3C2Tx,"CA, No matrix, SA",No second filler,10–100,13–56,0.45–135429,8–54.3
+10.1002/admi.201900961,2019,7,Ti3C2Tx,PVDF,"Ni, No second filler",0–20,100–360,0–3000,0.1–34.4
+10.1002/aelm.201901094,2019,7,Ti3C2Tx,GO,No second filler,50–90,7–12,46200–264000,29.5–53.5
+10.1007/s40820-019-0304-y,2019,5,Ti3C2Tx,"CNF, No matrix",CNT,73.2–93.8,38,546.6–23812,23.4–47.6
+10.1016/j.carbon.2019.10.009,2019,6,Ti3C2Tx,HEC,No second filler,96.8,10–100,437,9.2–20.3
+10.1016/j.cej.2018.10.174,2019,5,Ti3C2Tx,rGO,"No second filler, TiO2",0–50,1.92–9.17,8680.56–17368,13–28.2
+10.1016/j.compscitech.2019.107754,2019,10,Ti3C2Tx,NR,No second filler,4.7–22.7,34–246,30–1400,5.5–53.6
+10.1039/c9nr07331k,2019,7,Ti3C2Tx,ANF,No second filler,10–90,15–23,29.5–62827.2,5.5–33.5
+10.1039/c9ra06399d,2019,3,Ti3C2Tx,CNF,Ag NP,8.8–11.9,46,273.9–588.2,27.51–50.7
+10.1002/adma.201906769,2020,11,Ti3C2Tx,No matrix,No second filler,100,0.0023–0.069,500000,1–21.4
+10.1016/j.carbpol.2020.116467,2020,3,Ti3C2Tx,Chitosan,No second filler,50–75,13–37,234–1402,19.7–34.7
+10.1016/j.cej.2019.122475,2020,1,Ti3C2Tx,PVA,No second filler,19.5,27,716,44.4
+10.1016/j.compositesa.2020.105899,2020,5,Ti3C2Tx,CNF,g-C3N4,40–76.9,19.44–28.2,2742–16950,25–42.99
+10.1016/j.compositesa.2020.105927,2020,9,Ti3C2Tx,"ANF, No matrix",No second filler,10–100,2–22.5,20–451500,5–42.5
+10.1016/j.compscitech.2020.107995,2020,4,Ti3C2Tx,Cellulose paper,No second filler,-,200,379–2756,25–44.5
+10.1016/j.nanoen.2020.104741,2020,1,Ti3C2Tx,No matrix,No second filler,100,2.5,1894,24.1
+10.1021/acsaem.0c01650,2020,7,Ti3C2Tx,No matrix,No second filler,100,24–86,18000–375000,43.5–78
+10.1021/acsami.0c05692,2020,6,Ti3C2Tx,"MMT, No matrix",No second filler,50–100,25,1250–10526,28–72
+10.1021/acsami.0c07387,2020,10,Ti3C2Tx,"ANF, No matrix",No second filler,0–100,7.83–29.05,0–147140,0.5–42.5
+10.1021/acsami.0c09020,2020,4,Ti3C2Tx,PVA,AgNW,-,0.2,3032.14–1.13636e+06,5.2–36.4
+10.1021/acsami.0c12835,2020,5,Ti3C2Tx,No matrix,No second filler,100,6.06–34.5,0.15–3669.56,3.5–61.36
+10.1021/acsami.9b19768,2020,2,Ti3C2Tx,CNF,No second filler,50,35,350–621,28.5–32.8
+10.1021/acsnano.0c01312,2020,67,"Mo2Ti2C3Tx, Mo2TiC2Tx, Nb0.4V1.6CTx, Nb0.8V1.2CTx, Nb1.2V0.8CTx, Nb1.6V0.4CTx, Nb2CTx, Nb4C3Tx, Ti0.4Nb1.6CTx, Ti0.8Nb1.2CTx, Ti1.2Nb0.8CTx, Ti1.6Nb0.4CTx, Ti2CTx, Ti3C2Tx, Ti3CNTx, V2CTx",No matrix,No second filler,100,0.002–14.5,500–1.4e+06,1.4–69.5
+10.1021/acsnano.0c02401,2020,12,Ti3C2Tx,ANF,AgNW,4.5–72.7,38–98,10–372560,0.8–80
+10.1039/C9TC06361G,2020,5,Ti3C2Tx,"CNF, No matrix","AgNW, No second filler",66.7–100,9.1–23.5,3334–50000,21–42.8
+10.1039/D0MA00005A,2020,9,Ti3C2Tx,PEDOT:PSS,No second filler,0–75,6–46,15–38800,17–55.5
+10.1039/D0TC01249A,2020,6,Ti3C2Tx,"No matrix, WPU",No second filler,30–100,5.5–9.3,9680–598350,28.5–61.4
+10.1039/c9tc06304h,2020,7,Ti3C2Tx,No matrix,No second filler,100,5–39,80000–310000,41–81
+10.1088/2399-1984/ab92f5,2020,12,Ti3C2Tx,No matrix,"AgNW, No second filler",0–100,0.1–40,130700–1.52e+06,13.5–97
+10.1126/science.aba7977,2020,5,"Ti3C2Tx, Ti3CNTx",No matrix,No second filler,100,40,112500–522500,61–116
+10.1021/acsami.2c13849,2022,7,Ti3C2Tx,WPU,No second filler,70,73–510,663.34,10.8–45.3
+10.1016/j.compositesb.2022.110477,2023,6,Ti3C2Tx,No matrix,"GO, Graphene, No second filler",99–100,5,6800–10500,47.85–56.15
+10.1021/acsami.3c08279,2023,4,Ti3C2Tx,No matrix,"MWCNT@MoS2, No second filler",75–100,12–17,192700–455200,35–50
+10.1021/acsami.3c12171,2023,10,Ti3C2Tx,CNF,No second filler,10–90,-,3–1032.6,0.2–54
+10.1021/acsami.3c13722,2023,1,Ti3C2Tx,ANF,No second filler,50,-,23809.5,24.5
+10.1021/acsami.5c18064,2025,5,Ti3C2Tx,BC,Fe3O4/CuS,5–40,107,12200–43480,34.37–67.14
+10.1021/acsami.6c05980,2026,6,Ti3C2Tx,BC,Liquid metal (EGaIn),-,12,15000–186000,29.5–68
+10.1021/acsami.6c10745,2026,2,Ti3C2Tx,"No matrix, Tannic acid/lignosulfonate",No second filler,100,-,420200–617700,55–56.3
+10.1021/acsami.6c11230,2026,6,Ti3C2Tx,CMC-Na,No second filler,50–80,-,714.9–917,8.5–33
+10.1016/j.compositesa.2020.105764,-,8,Ti3C2Tx,PEDOT:PSS,No second filler,50–100,5–8,16076–102622,27–46
+10.1016/j.apsusc.2025.162705,2025,6,Ti3C2Tx,"No matrix, PVA",No second filler,0–100,5–12,0–432000,0.037–56.1
+10.1039/d3tc03024e,2024,5,Ti3C2Tx,PI,No second filler,60–100,12–17,66700–186500,28–56
+10.1002/cey2.174,2022,5,Ti3C2Tx,PBO,No second filler,0–90,13.9–27,0–2714,2–43
+10.34133/2022/9780290,2022,5,Ti3C2Tx,ANF/PVA,No second filler,20–80,120,9.5–357.1,18–70
+10.1016/j.compscitech.2019.107833,2019,5,Ti3C2Tx,PANI,No second filler,0–85,40,30–2440,16–36
+10.1016/j.compositesa.2022.106809,2022,2,Ti3C2Tx,Chitosan,No second filler,14.7–25.9,31–35,390–969,34–40.8
+10.1016/j.jallcom.2023.170241,2023,5,Ti3C2Tx,PI,No second filler,0–20,-,0–4.2,0–23.7
+10.1039/D1NJ04513J,2021,3,Ti3C2Tx,PEDOT:PSS,No second filler,50–90,7.5–11.4,9500–321000,29–52.2
